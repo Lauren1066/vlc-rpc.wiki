@@ -1,5 +1,3 @@
-## Setup
-
 1. Download the code from this repository, then unzip it.
 2. Install [Node.js](https://nodejs.org/en/download). You must use version 17.5 at the minimum due to [fetch](https://nodejs.org/dist/latest-v18.x/docs/api/globals.html#fetch)! We also currently do not support version 22.
 3. In the storage folder, make a file called `config.js`, and copy over the contents of `example_config.js`.
