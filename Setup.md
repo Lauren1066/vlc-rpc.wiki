@@ -28,8 +28,6 @@
 
     to start the program.
 
-12. If you would like to avoid using the terminal and have the script running at all times, watch this [video](https://youtu.be/enHCNvK6Vxw). Note: this will affect things that require user input, such as autoOMDB.
-
 ---
 
 **Note:** If you have activity privacy enabled on Discord, your status will not be visible. Make sure the setting shown below is enabled.
