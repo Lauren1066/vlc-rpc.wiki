@@ -1,7 +1,3 @@
-# VLC-RPC
-
-> An updated Discord rich presence for VLC media player
-
 ## Setup
 
 1. Download the code from this repository, then unzip it.
